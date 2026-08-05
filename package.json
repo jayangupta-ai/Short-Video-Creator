@@ -1,0 +1,25 @@
+{
+  "name": "shortcraft",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered Script-to-Short generator: idea to professional, editable vertical short videos.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c blue,magenta \"npm:dev:server\" \"npm:dev:web\"",
+    "dev:server": "npm run dev -w apps/server",
+    "dev:web": "npm run dev -w apps/web",
+    "build": "npm run build -w packages/shared && npm run build -w packages/renderer && npm run build -w apps/server && npm run build -w apps/web",
+    "typecheck": "npm run build -w packages/shared && npm run build -w packages/renderer && npm run typecheck -w packages/shared && npm run typecheck -w packages/renderer && npm run typecheck -w apps/server && npm run typecheck -w apps/web",
+    "start": "npm run start -w apps/server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "project_msgekcd51dsr4o",
+    "title": "Your 3 Money Habits i Wish i Learned at 20 Journey Starts…",
+    "idea": "3 money habits I wish I learned at 20",
+    "status": "ready",
+    "createdAt": "2026-08-05T18:10:38.102Z",
+    "updatedAt": "2026-08-05T18:10:53.568Z",
+    "videoConfig": {
+      "width": 1080,
+      "height": 1920,
+      "fps": 30,
+      "aspect": "9:16"
+    },
+    "styleId": "ocean-breeze",
+    "script": {
+      "idea": "3 money habits I wish I learned at 20",
+      "title": "Your 3 Money Habits i Wish i Learned at 20 Journey Starts…",
+      "hook": "Every expert started at zero — here is how 3 money habits i wish.",
+      "beats": [
+        {
+          "id": "beat_1",
+          "kind": "hook",
+          "sceneTitle": "Hook",
+          "narration": "Every expert started at zero — here is how 3 money habits.",
+          "visualHint": "Stock visuals related to money",
+          "keywords": [
+            "money",
+            "habits",
+            "wish",
+            "learned"
+          ],
+          "duration": 7.4
+        },
+        {
+          "id": "beat_2",
+          "kind": "content",
+          "sceneTitle": "Value 1",
+          "narration": "Your only competition in 3 money habits i wish i learned.",
+          "visualHint": "Stock visuals related to money",
+          "keywords": [
+            "money",
+            "habits",
+            "wish",
+            "learned"
+          ],
+          "duration": 7
+        },
+        {
+          "id": "beat_3",
+          "kind": "content",
+          "sceneTitle": "Value 2",
+          "narration": "Progress on 3 money habits i wish i learned at 20.",
+          "visualHint": "Stock visuals related to money",
+          "keywords": [
+            "money",
+            "habits",
+            "wish",
+            "learned"
+          ],
+          "duration": 7
+        },
+        {
+          "id": "beat_4",
+          "kind": "content",
+          "sceneTitle": "Value 3",
+          "narration": "Every expert on 3 money habits i wish i learned at.",
+          "visualHint": "Stock visuals related to money",
+          "keywords": [
+            "money",
+            "habits",
+            "wish",
+            "learned"
+          ],
+          "duration": 6.6
+        },
+        {
+          "id": "beat_5",
+          "kind": "content",
+          "sceneTitle": "Value 4",
+          "narration": "Your only competition in 3 money habits i wish i learned.",
+          "visualHint": "Stock visuals related to money",
+          "keywords": [
+            "money",
+            "habits",
+            "wish",
+            "learned"
+          ],
+          "duration": 7
+        },
+        {
+          "id": "beat_6",
+          "kind": "cta",
+          "sceneTitle": "CTA",
+          "narration": "Progress on 3 money habits i wish i learned at 20.",
+          "visualHint": "Stock visuals related to money",
+          "keywords": [
+            "money",
+            "habits",
+            "wish",
+            "learned"
+          ],
+          "duration": 7
+        },
+        {
+          "id": "beat_cta",
+          "kind": "cta",
+          "sceneTitle": "Follow",
+          "narration": "Save this. Your future self will.",
+          "visualHint": "A confident close, direct to camera or branded end card",
+          "keywords": [
+            "follow",
+            "save",
+            "money"
+          ],
+          "duration": 3.1
+        }
+      ],
+      "cta": "Save this. Your future self will thank you.",
+      "totalDuration": 45.1,
+      "suggestedHashtags": [
+        "money",
+        "habits",
+        "wish",
+        "learned",
+        "#moneytips",
+        "#learnontiktok",
+        "#didyouknow"
+      ],
+      "suggestedDescription": "3 money habits I wish I learned at 20 — watch this shorts short for a quick breakdown. money habits wish learned #moneytips #learnontiktok #didyouknow",
+      "tone": "inspirational",
+      "platform": "shorts",
+      "targetLength": 45
+    },
+    "scenes": [
+      {
+        "id": "scene_msgekoao1h531s",
+        "title": "Hook",
+        "kind": "hook",
+        "duration": 7.4,
+        "narration": "Every expert started at zero — here is how 3 money habits.",
+        "background": {
+          "type": "gradient",
+          "from": "#041e33",
+          "to": "#0a4d68",
+          "angle": 135,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1f76e1",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Hook",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1evbat",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 7.2,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Every expert started at zero — here is how 3 money habits.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_hook_msgekoao1g1wew",
+            "type": "text",
+            "name": "Hook",
+            "visible": true,
+            "start": 0.15,
+            "end": 4.5,
+            "layout": {
+              "anchor": "center",
+              "offsetX": 0,
+              "offsetY": -0.04
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.4
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "zoom-in",
+                "duration": 0.4,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "pulse"
+            },
+            "props": {
+              "type": "text",
+              "text": "Every expert started at zero — here is how 3 money habits i wish.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.1,
+                "fontWeight": 800,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.22,
+                "uppercase": false,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.4)",
+                  "blur": 22,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      },
+      {
+        "id": "scene_msgekoao1k61ey",
+        "title": "Value 1",
+        "kind": "content",
+        "duration": 7,
+        "narration": "Your only competition in 3 money habits i wish i learned.",
+        "background": {
+          "type": "gradient",
+          "from": "#0a4d68",
+          "to": "#041e33",
+          "angle": 45,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1jlj2e",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Value 1",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1i9r85",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 6.8,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Your only competition in 3 money habits i wish i learned.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      },
+      {
+        "id": "scene_msgekoao1nuxvp",
+        "title": "Value 2",
+        "kind": "content",
+        "duration": 7,
+        "narration": "Progress on 3 money habits i wish i learned at 20.",
+        "background": {
+          "type": "gradient",
+          "from": "#041e33",
+          "to": "#35e0c0",
+          "angle": 135,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1mif1j",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Value 2",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1l3g34",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 6.8,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Progress on 3 money habits i wish i learned at 20.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      },
+      {
+        "id": "scene_msgekoao1qet5p",
+        "title": "Value 3",
+        "kind": "content",
+        "duration": 6.6,
+        "narration": "Every expert on 3 money habits i wish i learned at.",
+        "background": {
+          "type": "gradient",
+          "from": "#041e33",
+          "to": "#0a4d68",
+          "angle": 45,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1px1aa",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Value 3",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1oz2mc",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 6.3999999999999995,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Every expert on 3 money habits i wish i learned at.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      },
+      {
+        "id": "scene_msgekoao1tx100",
+        "title": "Value 4",
+        "kind": "content",
+        "duration": 7,
+        "narration": "Your only competition in 3 money habits i wish i learned.",
+        "background": {
+          "type": "gradient",
+          "from": "#0a4d68",
+          "to": "#041e33",
+          "angle": 135,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1sl03l",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Value 4",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1rty9o",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 6.8,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Your only competition in 3 money habits i wish i learned.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      },
+      {
+        "id": "scene_msgekoao1xnvud",
+        "title": "CTA",
+        "kind": "cta",
+        "duration": 7,
+        "narration": "Progress on 3 money habits i wish i learned at 20.",
+        "background": {
+          "type": "gradient",
+          "from": "#041e33",
+          "to": "#35e0c0",
+          "angle": 45,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1vl7ho",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Follow for more",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1u8e5q",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 6.8,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Progress on 3 money habits i wish i learned at 20.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_hashtags_msgekoao1wv1hh",
+            "type": "text",
+            "name": "Hashtags",
+            "visible": true,
+            "start": 0.3,
+            "end": 8,
+            "layout": {
+              "anchor": "bottom",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.16
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-up",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "none",
+                "duration": 0,
+                "easing": "linear"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "money  habits  wish  learned",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.036,
+                "fontWeight": 600,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 1,
+                "lineHeight": 1.3,
+                "uppercase": false,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 12,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      },
+      {
+        "id": "scene_msgekoao215gnt",
+        "title": "Follow",
+        "kind": "cta",
+        "duration": 3.1,
+        "narration": "Save this. Your future self will.",
+        "background": {
+          "type": "gradient",
+          "from": "#041e33",
+          "to": "#0a4d68",
+          "angle": 135,
+          "animated": true
+        },
+        "layers": [
+          {
+            "id": "layer_title_msgekoao1zpi8a",
+            "type": "text",
+            "name": "Title",
+            "visible": true,
+            "start": 0,
+            "end": 6,
+            "layout": {
+              "anchor": "top",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-down",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "Follow for more",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.055,
+                "fontWeight": 800,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 2,
+                "lineHeight": 1.15,
+                "uppercase": true,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.3)",
+                  "blur": 16,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_cap_msgekoao1ym26p",
+            "type": "caption",
+            "name": "Caption",
+            "visible": true,
+            "start": 0.25,
+            "end": 2.9,
+            "layout": {
+              "anchor": "lower-third",
+              "offsetX": 0,
+              "offsetY": 0.02
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.3
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "fade",
+                "duration": 0.25,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "fade",
+                "duration": 0.2,
+                "easing": "easeIn"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "caption",
+              "text": "Save this. Your future self will.",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.085,
+                "fontWeight": 700,
+                "color": "#ffffff",
+                "align": "center",
+                "letterSpacing": -0.5,
+                "lineHeight": 1.35,
+                "uppercase": false,
+                "chip": {
+                  "color": "rgba(0,0,0,0.28)",
+                  "paddingX": 14,
+                  "paddingY": 10,
+                  "radius": 14
+                },
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 18,
+                  "offsetX": 0,
+                  "offsetY": 3
+                }
+              },
+              "caption": {
+                "captionStyle": "boxed",
+                "highlight": {
+                  "color": "#35e0c0"
+                }
+              }
+            }
+          },
+          {
+            "id": "layer_hashtags_msgekoao20kfgb",
+            "type": "text",
+            "name": "Hashtags",
+            "visible": true,
+            "start": 0.3,
+            "end": 8,
+            "layout": {
+              "anchor": "bottom",
+              "offsetX": 0,
+              "offsetY": 0
+            },
+            "size": {
+              "w": 0.9,
+              "h": 0.16
+            },
+            "rotation": 0,
+            "opacity": 1,
+            "animation": {
+              "enter": {
+                "type": "slide-up",
+                "duration": 0.35,
+                "easing": "easeOut"
+              },
+              "exit": {
+                "type": "none",
+                "duration": 0,
+                "easing": "linear"
+              },
+              "emphasis": "none"
+            },
+            "props": {
+              "type": "text",
+              "text": "money  habits  wish  learned",
+              "visuals": {
+                "fontFamily": "'Space Grotesk', 'Inter', system-ui, sans-serif",
+                "fontSize": 0.036,
+                "fontWeight": 600,
+                "color": "#35e0c0",
+                "align": "center",
+                "letterSpacing": 1,
+                "lineHeight": 1.3,
+                "uppercase": false,
+                "shadow": {
+                  "color": "rgba(0,0,0,0.35)",
+                  "blur": 12,
+                  "offsetX": 0,
+                  "offsetY": 2
+                }
+              }
+            }
+          }
+        ],
+        "transition": {
+          "type": "fade",
+          "duration": 0.25
+        }
+      }
+    ]
+  }
+]

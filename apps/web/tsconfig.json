@@ -1,0 +1,17 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
+    "baseUrl": ".",
+    "paths": {
+      "@shortcraft/shared": ["../../packages/shared/src/index.ts"],
+      "@shortcraft/renderer": ["../../packages/renderer/src/index.ts"]
+    }
+  },
+  "include": ["src", "vite.config.ts"]
+}
